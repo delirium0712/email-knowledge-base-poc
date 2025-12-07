@@ -1,0 +1,28 @@
+{
+  "total_queries": 20,
+  "categories": {
+    "buy_recommendations": 2,
+    "earnings_reports": 2,
+    "financial_models": 2,
+    "market_outlook": 2,
+    "analyst_reports": 2,
+    "investment_thesis": 2,
+    "price_targets": 2,
+    "portfolio_recommendations": 2,
+    "regulatory_news": 2,
+    "comparative_analysis": 2
+  },
+  "difficulty_distribution": {
+    "easy": 7,
+    "medium": 7,
+    "hard": 6
+  },
+  "evaluation_dimensions": [
+    "Retrieval Accuracy (Are correct documents retrieved?)",
+    "Ranking Quality (Are most relevant docs ranked highest?)",
+    "Answer Quality (Is LLM response accurate and grounded?)",
+    "Keyword Coverage (Does response include expected keywords?)",
+    "Document Type Coverage (Are correct doc types retrieved?)",
+    "Semantic Understanding (Does system understand query intent?)"
+  ]
+}
